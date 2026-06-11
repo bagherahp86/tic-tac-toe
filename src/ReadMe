@@ -1,0 +1,66 @@
+# 🎮 Tic Tac Toe - Java Swing Project
+
+A simple **Tic Tac Toe game** built using Java Swing.  
+This project is my first GUI application and demonstrates basic concepts of object-oriented programming and event-driven programming in Java.
+
+---
+
+## ✨ Features
+
+- 🎯 2-player Tic Tac Toe game (X and O)
+- 🖱️ Click-based GUI using Java Swing
+- 🔄 Random first turn selection
+- 🏆 Winner detection (rows, columns, diagonals)
+- 🤝 Draw detection
+- 🔁 Option to play again after winning
+- 🎨 Simple and clean interface
+
+---
+
+## 🧠 How the Game Works
+
+- The game starts with a random player (X or O)
+- Players take turns clicking on empty cells
+- The system automatically switches turns after each move
+- After every move, the game checks:
+  - If a player has won
+  - If the game is a draw
+- If someone wins, a dialog box shows the winner
+- Players can restart the game without closing the window
+
+---
+
+## 🏗️ Project Structure
+
+- `Main` → Handles game logic, button clicks, and winner detection
+- `app` → Main JFrame window and turn management
+- `panel` → Custom JPanel (grid UI styling)
+- `jbutton_extended` → Helper methods for button state checking
+
+---
+
+## ⚙️ Technologies Used
+
+- Java
+- Swing (JFrame, JButton, JPanel, JLabel)
+- AWT (Graphics, Layouts)
+- Event Handling (ActionListener)
+
+---
+
+## 📌 Key Concepts Practiced
+
+- Object-Oriented Programming (OOP)
+- GUI Development in Java
+- Event-driven programming
+- Game logic implementation
+- Array manipulation
+- Condition checking (win/draw logic)
+
+---
+
+## 🚀 How to Run
+
+1. Clone the repository:
+```bash
+git clone https://github.com/your-username/tic-tac-toe.git
